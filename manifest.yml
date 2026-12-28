@@ -1,0 +1,13 @@
+# Flipper Apps Catalog manifest (prepared, not yet submitted).
+# Before submitting: add real qFlipper screenshots under screenshots/
+# and update commit_sha to the release commit.
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Savedal/Darkness-at-Home.git
+    commit_sha: 0000000000000000000000000000000000000000
+short_description: Text horror adventure - escape the dark house
+description: "@README.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/ss0.png
