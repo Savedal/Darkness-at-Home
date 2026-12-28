@@ -5,7 +5,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Savedal/Darkness-at-Home.git
-    commit_sha: bf7feab0350317167538b1240dd27fb9b5be0a6c
+    commit_sha: 8f89ad66356fb9289475fed6c68234d02901e787
 short_description: Text horror adventure - escape the dark house
 description: "@README.md"
 changelog: "@CHANGELOG.md"
